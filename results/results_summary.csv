@@ -1,0 +1,17 @@
+Method,Outcome,Effect,Estimate,P-value,Significant
+ITS (Single),New Page Views,Level Shift,-328.4539215686269,0.024712245927793117,True
+ITS (Single),New Page Views,Trend Change,94.2457983193276,6.319880174290463e-08,True
+ITS (Single),Returning Page Views,Level Shift,-557.4217468805698,0.22693031358671742,False
+ITS (Single),Returning Page Views,Trend Change,80.85668449197831,0.09168451757118924,False
+ITS (Single),New Leads,Level Shift,5.842156862745098,0.0060178787592301735,True
+ITS (Single),New Leads,Trend Change,-0.42394957983193265,0.04838625163716586,True
+ITS (Single),Returning Leads,Level Shift,3.097281639928698,0.023412751403265587,True
+ITS (Single),Returning Leads,Trend Change,-0.3508976317799849,0.013274834949540642,True
+DiD (Basic),New Page Views,DiD Estimate,176.51568627450774,0.631852932850582,False
+DiD (Basic),Returning Page Views,DiD Estimate,-1503.4862745098203,0.26355560879992745,False
+DiD (Basic),New Leads,DiD Estimate,-25.564705882352964,2.0819586910634038e-07,True
+DiD (Basic),Returning Leads,DiD Estimate,-3.1019607843137367,0.167888686577233,False
+DiD (Week FE),New Page Views,DiD Estimate,176.5156862744283,0.5516037674387062,False
+DiD (Week FE),Returning Page Views,DiD Estimate,-1503.4862745098017,0.16786038199657183,False
+DiD (Week FE),New Leads,DiD Estimate,-25.564705882352662,5.539911555127364e-10,True
+DiD (Week FE),Returning Leads,DiD Estimate,-3.1019607843137713,0.14369807330014195,False
